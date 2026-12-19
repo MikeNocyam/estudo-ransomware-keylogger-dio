@@ -119,25 +119,6 @@ Algumas medidas recomendadas:
 
 As bibliotecas são estudadas de acordo com suas finalidades. Este projeto não implementa captura clandestina de teclado nem transmissão de informações coletadas.
 
-## 📂 5. Estrutura do projeto
-
-```text
-estudo-ransomware-keylogger/
-│
-├── README.md
-│
-├── docs/
-│   ├── ransomware.md
-│   ├── keylogger.md
-│   └── medidas-de-defesa.md
-│
-├── simulacoes/
-│   ├── simulacao_ransomware.py
-│   └── simulacao_keylogger.py
-│
-└── images/
-    ├── capa.png
-    └── evidencias.png
 ```
 
 ## 📚 6. Aprendizados
