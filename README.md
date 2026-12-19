@@ -23,7 +23,7 @@ O projeto foi desenvolvido com finalidade exclusivamente educacional, buscando a
 - Documentar os aprendizados e compartilhar conhecimento no GitHub.
 
 ## 🦠 1. Ransomware
-
+![ransomware](images/ransomware.png)
 ### O que é?
 
 Ransomware é um tipo de malware que pode criptografar arquivos de uma vítima e exigir um pagamento para supostamente recuperar o acesso aos dados.
@@ -54,6 +54,7 @@ A proposta é trabalhar com arquivos fictícios e demonstrar visualmente o conce
 - Demonstração conceitual do processo de recuperação.
 
 ## ⌨️ 2. Keylogger
+![ransomware](images/keylogger.png)
 
 ### O que é?
 
@@ -171,13 +172,8 @@ Nenhum código deste projeto deve ser interpretado como uma ferramenta de malwar
 
 ## 🏁 Conclusão
 
-Este projeto representa uma oportunidade de colocar em prática os conhecimentos adquiridos durante os estudos de cibersegurança.
+Este projeto representa uma oportunidade de colocar em prática os conhecimentos adquiridos durante os estudos de cibersegurança. Compreender ameaças como Ransomware e Keylogger permite reconhecer seus riscos, identificar possíveis comportamentos maliciosos e desenvolver uma visão mais consciente sobre proteção de dados. A segurança digital exige aprendizado contínuo, responsabilidade e atenção às boas práticas.
 
-Compreender ameaças como Ransomware e Keylogger permite reconhecer seus riscos, identificar possíveis comportamentos maliciosos e desenvolver uma visão mais consciente sobre proteção de dados.
-
-A segurança digital exige aprendizado contínuo, responsabilidade e atenção às boas práticas.
-
-**Estudar, compreender e se proteger: esse é o caminho!** 🔐
 
 ---
 
